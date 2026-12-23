@@ -1,2 +1,7 @@
-# 13f-concentration-meter
-13F Concentration Meter — Eleanor Ridge financial tool by Shimran Alam
+# 13F Concentration Meter
+
+Top-10 weight tells the machine type.
+
+Free 13f tool from Eleanor Ridge. Education only, not financial advice.
+
+Built by Shimran Alam.
